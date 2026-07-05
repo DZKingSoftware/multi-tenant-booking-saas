@@ -1,0 +1,68 @@
+# Dependency directories
+node_modules/
+jspm_packages/
+web_modules/
+
+# Build and compilation outputs
+dist/
+build/
+out/
+.next/
+.nuxt/
+.cache/
+.parcel-cache/
+.turbo/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+!.env.example
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Diagnostic reports (Node.js)
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.project
+.classpath
+.settings/
+
+# Testing
+coverage/
+.nyc_output/
+.playwright/
+playwright-report/
+test-results/
+
+# Databases (in case of local development backups/SQLite)
+*.db
+*.db-journal
+*.sqlite
+*.sqlite-journal
+
+# Docker override config (local override)
+docker-compose.override.yml
